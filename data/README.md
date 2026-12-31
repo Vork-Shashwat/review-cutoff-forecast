@@ -6,7 +6,7 @@ The main experiment uses `train_transaction.csv` from the Kaggle competition [IE
 
 ## Agent records (included)
 
-`agents/older_agents.csv` (3,368 actions of 4 agents) and `agents/newer_agents.csv` (6,727 actions of 9 agents) were built from public runs of [tau2-bench](https://github.com/sierra-research/tau2-bench) by Sierra Research, which has an MIT licence. The agents handle customer requests in a test shop and a test airline. Appendix E of the paper lists their names, and here they are numbered in alphabetical order.
+`agents/older_agents.csv` (3,368 actions of 4 agents) and `agents/newer_agents.csv` (6,727 actions of 9 agents) were built from public runs of [tau2-bench](https://github.com/sierra-research/tau2-bench) by Sierra Research, which has an MIT licence. The agents handle customer requests in a test shop and a test airline. Appendix D of the paper lists their names, and here they are numbered in alphabetical order.
 
 Each row is one completed action that moves money.
 

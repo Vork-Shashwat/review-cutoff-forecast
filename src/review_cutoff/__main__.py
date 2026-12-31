@@ -28,8 +28,6 @@ def build_parser():
     command("test", "run the experiment on the locked test days", "my_results/cards_test")
     command("extra-checks", "run the exploratory checks", "my_results/cards_extra_checks")
     command("rolling-test", "repeat the experiment over five periods", "my_results/cards_rolling")
-    p = command("extreme-losses", "simulate extreme daily losses (Appendix C)", "my_results/cards_practice")
-    p.add_argument("--days", type=int, default=100_000)
 
     p = command("figures", "draw the figures of the paper from stored results", "my_results/figures")
     p.add_argument("--practice", type=Path, default=Path("results/cards_practice"))
@@ -64,9 +62,6 @@ def main():
     elif a.command == "rolling-test":
         from .rolling_test import run
         run(a.work, a.out)
-    elif a.command == "extreme-losses":
-        from .extreme_losses import run
-        run(a.work, a.out, a.days)
     elif a.command == "figures":
         from .figures import draw_all
         draw_all(a.practice, a.test, a.out)

@@ -57,7 +57,6 @@ src/review_cutoff/
     experiment.py           step 3: the three hypotheses
     extra_checks.py         exploratory checks
     rolling_test.py         the same test over five periods (added after the main test)
-    extreme_losses.py       simulated extreme losses (Appendix C)
     fake_data.py            artificial data for trying things out
     figures.py              figures of the paper
     agents/                 second test, on records of software agents
@@ -103,7 +102,6 @@ python -m review_cutoff train
 python -m review_cutoff practice
 python -m review_cutoff test
 python -m review_cutoff extra-checks
-python -m review_cutoff extreme-losses
 python -m review_cutoff rolling-test
 ```
 

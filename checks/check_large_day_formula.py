@@ -1,4 +1,4 @@
-"""Compare the large-day formula with the bound of Theorem 1(a) on the real days (Appendix E).
+"""Compare the large-day formula with the bound of Theorem 1(a) on the real days (Appendix D).
 
     python checks/check_large_day_formula.py
 

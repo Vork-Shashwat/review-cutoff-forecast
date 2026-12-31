@@ -5,7 +5,7 @@
 The older agents are the runs stored in the repository. The newer agents are the standard
 text entries of its leaderboard that offer run files for both domains; those files
 (about 900 MB) are downloaded to OUT_DIR/runs. Agents are numbered in alphabetical order of
-their names, which are listed in Appendix E of the paper. The leaderboard may have grown since.
+their names, which are listed in Appendix D of the paper. The leaderboard may have grown since.
 """
 import argparse
 import json
