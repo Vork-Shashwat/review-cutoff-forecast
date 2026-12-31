@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+*.egg-info/
+.pytest_cache/
+.venv/
+work/
+my_results/
+my_data/
+*.parquet
+*.joblib
+train_transaction.csv
+fake.csv

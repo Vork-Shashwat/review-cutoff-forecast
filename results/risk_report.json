@@ -1,0 +1,15 @@
+{
+ "chosen": "gradient boosting",
+ "validation": {
+  "logistic regression": {
+   "brier": 0.02678098341663723,
+   "auc": 0.8701257812612431,
+   "average_precision": 0.46167157391295166
+  },
+  "gradient boosting": {
+   "brier": 0.02250943253892151,
+   "auc": 0.9206907019977236,
+   "average_precision": 0.6027694485078869
+  }
+ }
+}

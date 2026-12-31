@@ -1,0 +1,30 @@
+{
+ "rows": 590540,
+ "columns": 394,
+ "days": {
+  "train": 109,
+  "valid": 37,
+  "test": 36
+ },
+ "rows_by_part": {
+  "train": 380100,
+  "valid": 107737,
+  "test": 102703
+ },
+ "train": {
+  "fraud_share": 0.0341804788213628,
+  "mean_daily_volume": 3487.1559633027523,
+  "smallest_day": 2204,
+  "largest_day": 6852,
+  "amount_mean": 134.46535411733754,
+  "amount_median": 69.483,
+  "amount_p99": 1099.99,
+  "tail_index": {
+   "0.005": 3.21,
+   "0.01": 2.27,
+   "0.02": 1.97,
+   "0.05": 1.91
+  },
+  "columns_over_half_missing": 190
+ }
+}
