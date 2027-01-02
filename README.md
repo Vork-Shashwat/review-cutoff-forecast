@@ -1,5 +1,11 @@
 # Fixed and updating cutoffs for human review with uncertain volume
 
+[![tests](https://github.com/Vork-Shashwat/review-cutoff-forecast/actions/workflows/tests.yml/badge.svg)](https://github.com/Vork-Shashwat/review-cutoff-forecast/actions/workflows/tests.yml)
+
+**In short:** a fraud team can check only a fixed number of payments a day, and must decide on each one as it arrives. This project measures how much value a fixed risk cutoff loses when the day's volume is forecast wrongly, tests the formula on 590,540 real card transactions, and shows that a cutoff which updates itself during the day cuts the loss from 6.5% to 1.2%.
+
+**Skills used:** Python, pandas, scikit-learn (logistic regression, gradient boosting), time-series volume forecasting, dynamic programming, Q-learning, bootstrap confidence intervals, hypotheses fixed before the test data were opened, and pytest.
+
 Code and results for the paper *The Cost of a Fixed Cutoff in Real-Time Human Review with Uncertain Volume* by Shashwat Vishwakarma and Dr. Shubham Jaiswal (P.G.D.A.V. College, University of Delhi).
 
 A review team can check only `B` payments a day, and each one has to be decided when it arrives. A simple rule is to review every payment whose expected benefit is above a cutoff. The cutoff depends on how many payments are expected that day, so a wrong forecast costs something. Even with a perfect forecast some value is lost, because the benefits shift over time and differ between days. This project works out how much the cutoff loses, tests the formula on 590,540 card transactions, and compares it with rules that correct themselves during the day.
